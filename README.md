@@ -31,8 +31,11 @@
 - Exploring how AI can improve the tools I build
 
 
-
 More projects and full case studies on my [website](https://iankimani.me).
+
+## GitHub
+
+![GitHub Stats](./profile/stats.svg)
 
 <!--
 **Ian-Kimani/Ian-Kimani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
