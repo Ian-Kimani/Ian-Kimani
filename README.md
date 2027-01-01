@@ -2,52 +2,37 @@
 
 [Website](https://iankimani.me) · [LinkedIn](https://www.linkedin.com/in/ian-wabacha) · [X](https://x.com/Iannoh35243)
 
-- Software Engineer | Full Stack Developer
-- Building practical tools with JavaScript, TypeScript, Python & modern web tech
-- Based in Nairobi, Kenya
+Software engineer based in Nairobi, Kenya. I build practical software for real-world problems, with a focus on backend and full-stack development.
 
 ## Projects
 
-- **[KahawaManager Edge](https://www.iankimani.me/case-study/kahawamanager-edge)** — Offline-first desktop IoT system for coffee factories. Connects directly to digital weighing scales + thermal printers via PySerial, records deliveries locally (even during power/internet outages), prints receipts, and sends SMS confirmations to farmers.
-- **[KahawaManager Cloud](https://www.iankimani.me/case-study/kahawamanager-cloud)** — Multi-tenant cloud dashboard that syncs with offline Edge devices using a custom Delta Sync protocol. Handles analytics, factory expenses, farmer advances, bulk SMS, and end-of-season payments.
-- **[Miliqo](https://iankimani.me/case-study/miliqo)** — Multi-tenant property management SaaS. Automated rent billing, arrears calculation, utility sub-metering, and print-ready invoices.
-- **[Job-Hunter](https://github.com/Ian-Kimani/Job-Hunter)** – Job hunting tool built with Python.
-- **[TutaPass](https://github.com/Ian-Kimani/TutaPass)** – An AI study Coach that helps learners understand why the answer is correct, helps them plan their studies, shows them their weak areas, and explains the answer in a simple context that a learner can understand. 
+- **[KahawaManager Edge](https://iankimani.me/case-study/kahawamanager-edge)** — A desktop application for coffee factory weighing stations. It connects to digital weighing scales and thermal printers, records deliveries locally, and handles tasks such as receipt printing, SMS and cloud synchronisation in the background.
+- **[KahawaManager Cloud](https://iankimani.me/case-study/kahawamanager-cloud)** — A cloud platform for cooperatives to manage factories, farmers, deliveries, expenses, advances, reports and payout preparation. It receives delivery records from the Edge application and provides role-based access to different users.
+- **[Miliqo](https://iankimani.me/case-study/miliqo)** — Property management software for tracking units, tenants, rent, payments, expenses and utility billing.
+- **[TutaPass](https://github.com/Ian-Kimani/TutaPass)** — An AI-powered study coach that helps learners understand concepts, identify weak areas and plan revision.
+- **[Job-Hunter](https://github.com/Ian-Kimani/Job-Hunter)** — A Python tool for organising and supporting the job search process.
 
 ## Skills
 
-**Languages:**  Python · JavaScript · SQL · Bash  . C++ (Arduino)
+- **Languages:** Python · JavaScript · SQL · Bash · C++ (Arduino)
+- **Backend:** Node.js · Express · REST APIs · Prisma · JWT · Role-based access control
+- **Frontend:** React · Vite · Tailwind CSS
+- **Databases:** PostgreSQL · SQLite · Relational data modelling
+- **Tools & platforms:** Git · GitHub · Docker · Render · Vercel · Neon
+- **Integrations:** PySerial · Thermal receipt printing · SMS · M-Pesa
 
-**Backend:**  Node.js · Express · Prisma · REST APIs · JWT · RBAC  
-**Frontend:**  React · Vite · Tailwind CSS  
-**Databases:**  PostgreSQL · SQLite · Multi-tenant architecture  
-**Cloud & DevOps:**  Docker · Azure · Git/GitHub . CI/CD concepts
+## Current interests
 
-## What I focus on
+- Cloud engineering and AWS
+- AI applications and agents
+- Blockchain and Web3
+- Internet governance and digital policy
+- Applied research across computing, mathematics and real-world systems
 
-- Building reliable full-stack systems
-- Clean architecture and good data modelling
-- Clean backend APIs with strong data isolation
-- Exploring how AI can improve the tools I build
-
+I'm interested in building useful technology, understanding the systems behind it, and learning through practical work.
 
 More projects and full case studies on my [website](https://iankimani.me).
 
 ## GitHub
 
 ![GitHub Stats](./profile/stats.svg)
-
-<!--
-**Ian-Kimani/Ian-Kimani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
